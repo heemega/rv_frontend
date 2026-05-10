@@ -1,0 +1,159 @@
+{
+  "sidebar": {
+    "dashboard": "Dashboard",
+    "leads": "Leads",
+    "contacts": "Contacts",
+    "deals": "Deals",
+    "companies": "Companies",
+    "investor": "Investor Relations",
+    "settings": "Settings",
+    "help": "Help center"
+  },
+  "header": {
+    "search_here": "Search here",
+    "sign_out": "Sign out",
+    "settings": "Settings"
+  },
+  "click_to_upgrade": {
+    "label": "Upgrade"
+  },
+  "leads": {
+    "recommended_Leads": "Recommended Leads",
+    "click_see_more": "Click 'See more' to access up to 100 leads daily",
+    "found_lead": "Found {{count}} lead, searching for more...",
+    "found_lead_plural": "Found {{count}} leads, searching for more...",
+    "refresh_AI_selection": "Refresh AI selection",
+    "share_leads": "Share leads",
+    "edit_icp": "Edit ICP",
+    "fit": "fit",
+    "search_or_prompt_here": "Search or prompt here...",
+    "currently_generating_leads": "Currently generating leads, please wait a moment",
+    "no_leads_found": "No leads found at the moment.",
+    "disclaimer": "The leads provided are intended for professional B2B communication only. To respect privacy and comply with GDPR, do not contact individuals for personal purposes or add them to newsletters without their clear consent.",
+    "notifications": {
+      "update_success_title": "Successful",
+      "update_success_text": "Preferences updated successfully",
+      "update_failed_title": "Update Failed",
+      "update_failed_text": "Failed to update preferences"
+    },
+    "email_unavailable_title": "Email unavailable",
+    "email_unavailable_text": "This lead does not have an email address available yet.",
+    "toast": {
+      "opened_gmail_compose": "Opened Gmail compose",
+      "popup_blocked": "Popup blocked. Please allow popups and try again.",
+      "intro_sent": "Intro email sent successfully",
+      "generate_intro_failed": "Failed to generate intro email",
+      "subject_body_required": "Subject and body are required",
+      "failed_send_intro": "Failed to send intro email",
+      "failed_send_after_auth": "Failed to send intro email after Gmail authorization"
+    },
+    "dialogs": {
+      "not_enough_leads_title": "Not enough leads",
+      "not_enough_leads_text": "We couldn't find enough leads with your current criteria.",
+      "we_can_try_to_find_more": "We can try to find about {{count}} more.",
+      "not_enough_leads_confirm": "Expand search",
+      "not_enough_leads_cancel": "Keep current leads",
+      "subscription_required_title": "Subscription Required",
+      "subscription_required_text": "You need to have a subscription to refresh Leads.",
+      "ok": "OK",
+      "refresh_unavailable_title": "Refresh Unavailable",
+      "refresh_unavailable_upgrade_text": "Your next refresh is in <strong>{{time}}</strong><br/><span style=\"font-size:0.95rem;color:#6b7280\">But you can upgrade your plan to generate more leads now</span>",
+      "upgrade": "Upgrade",
+      "no_leads_found_title": "No Leads Found",
+      "success_title": "Success",
+      "leads_refreshed_success": "Leads refreshed successfully!",
+      "error_title": "Error",
+      "failed_refresh_text": "Failed to refresh leads"
+    },
+    "empty": {
+      "generating_details": "We are still searching for leads based on your preferences. Please check back shortly.",
+      "update_buyer_persona": "Update your buyer persona to help us find more relevant leads for you."
+    },
+    "subscription": {
+      "cta_text": "Want to see more leads? Upgrade your subscription."
+    },
+    "click_to_upgrade": {
+      "see_more": "See more"
+    },
+    "aria": {
+      "reload_leads": "Reload leads",
+      "share_leads": "Share leads",
+      "lead_settings": "Lead settings"
+    }
+  },
+  "leadcard": {
+    "add_to_deal": "Add to Deal",
+    "adding": "Adding..."
+  },
+  "leadcard_mobile": {
+    "add_to_deal": "Add to Deal",
+    "adding": "Adding..."
+  },
+  "dashboard": {
+    "hi": "Hi",
+    "how_can_i_help_you_today" : "How can I help you today"
+  },
+  "deals": {
+    "deals_pipeline": "Deals Pipeline",
+    "expected": "expected",
+    "add_stage": "Add stage",
+    "new": "new",
+    "contacted": "Contacted",
+    "qualified": "Qualified",
+    "proposal_sent": "Proposal Sent",
+    "loading_pipeline": "Loading deals pipeline...",
+    "totals": {
+      "expected_percent": "{{percent}}% expected"
+    },
+    "add_stage_with_plus": "+ {{label}}",
+    "delete_stage_title": "Delete stage?",
+    "delete_stage_warning": "Leads in \"{{stageName}}\" will be deleted permanently.",
+    "no": "No",
+    "yes_delete": "Yes, delete",
+    "add_lead_to_stage_title": "Add Lead to Stage",
+    "avatar_lead_label": "Lead",
+    "lead_form": {
+      "full_name": "Full name",
+      "title": "Title",
+      "company": "Company",
+      "email": "Email",
+      "phone": "Phone",
+      "deal_value": "Deal value",
+      "stage_name_placeholder": "Stage name",
+      "create_stage_title": "Create new stage",
+      "add_stage": "Add stage",
+      "add_lead": "Add lead",
+      "adding": "Adding..."
+    },
+    "delete_lead_title": "Delete lead?",
+    "delete_lead_text": "This will remove \"{{name}}\" from the pipeline.",
+    "delete_lead_unable_text": "Unable to delete this lead because its id is missing. Please refresh the page and try again.",
+    "edit_lead_title": "Edit Lead",
+    "save_changes": "Save changes",
+    "comments_files_title": "Comments & Files",
+    "close": "Close",
+    "loading": "Loading...",
+    "no_comments": "No comments",
+    "drop_files_here": "Drop files here",
+    "or_click_upload": "or click to upload (max 5 files)",
+    "download_file": "Download file",
+    "remove": "Remove",
+    "files_selected": "{{count}} file selected",
+    "files_selected_plural": "{{count}} files selected",
+    "cancel": "Cancel",
+    "save": "Save",
+    "saving": "Saving...",
+    "toast": {
+      "failed_generate_suggested": "Failed to generate suggested mail",
+      "suggested_copied": "Suggested mail copied",
+      "suggested_saved": "Suggested mail saved",
+      "failed_save_suggested": "Failed to save suggested mail"
+    }
+  },
+  "companies": {
+    "companies": "Companies",
+    "search_company": "Search Company",
+    "show" : "Show",
+    "filters" : "Filters"
+  }
+}

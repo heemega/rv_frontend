@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <!-- Google tag (gtag.js) -->
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=%VITE_GA_MEASUREMENT_ID%"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+
+      gtag("config", "%VITE_GA_MEASUREMENT_ID%", {
+        'debug_mode': "%VITE_GA_DEBUG%" === 'true'
+      });
+    </script>
+    <!-- Google Tag Manager -->
+    <script>
+      (function (w, d, s, l, i) {
+        w[l] = w[l] || [];
+        w[l].push({ "gtm.start": new Date().getTime(), event: "gtm.js" });
+        var f = d.getElementsByTagName(s)[0],
+          j = d.createElement(s),
+          dl = l != "dataLayer" ? "&l=" + l : "";
+        j.async = true;
+        j.src = "https://www.googletagmanager.com/gtm.js?id=" + i + dl;
+        f.parentNode.insertBefore(j, f);
+      })(window, document, "script", "dataLayer", "GTM-MV4DZ2H3");
+    </script>
+    <!-- End Google Tag Manager -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="%VITE_META_ROBOTS%" />
+    <meta name="google-site-verification" content="bNhg6xTfjrUmzToB025SVwiS55NgJXkoKGGejZJDYME" />
+    
+    <!-- Primary Meta Tags -->
+    <title>LeadRep AI - AI-Powered Customer Relationship Automation Platform</title>
+    <meta name="title" content="LeadRep AI - AI-Powered Customer Relationship Automation Platform" />
+    <meta name="description" content="Transform your sales process with LeadRep AI. Automate lead generation, manage customer relationships, and boost conversions with our intelligent CRM platform. Start your 7-day free trial." />
+    <meta name="keywords" content="AI CRM, lead generation, customer relationship management, sales automation, B2B leads, CRM software, sales pipeline, lead management" />
+    <meta name="author" content="LeadRep AI" />
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://leadrep.ai/" />
+    <meta property="og:title" content="LeadRep AI - AI-Powered Customer Relationship Automation" />
+    <meta property="og:description" content="Transform your sales process with AI-powered lead generation and customer relationship automation. Start your free trial today." />
+    <meta property="og:image" content="https://leadrep.ai/leadRep-logo.png" />
+    <meta property="og:site_name" content="LeadRep AI" />
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://leadrep.ai/" />
+    <meta property="twitter:title" content="LeadRep AI - AI-Powered Customer Relationship Automation" />
+    <meta property="twitter:description" content="Transform your sales process with AI-powered lead generation and customer relationship automation. Start your free trial today." />
+    <meta property="twitter:image" content="https://leadrep.ai/leadRep-logo.png" />
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="/leadRep-logo.png" />
+    <link rel="apple-touch-icon" href="/leadRep-logo.png" />
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://leadrep.ai/" />
+    
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "LeadRep AI",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web",
+      "url": "https://leadrep.ai",
+      "description": "AI-powered customer relationship automation platform for lead generation and sales management",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD",
+        "description": "7-day free trial"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "LeadRep AI",
+        "url": "https://leadrep.ai",
+        "logo": "https://leadrep.ai/leadRep-logo.png"
+      }
+    }
+    </script>
+  </head>
+  <body>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript
+      ><iframe
+        src="https://www.googletagmanager.com/ns.html?id=GTM-MV4DZ2H3"
+        height="0"
+        width="0"
+        style="display: none; visibility: hidden"
+      ></iframe
+    ></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

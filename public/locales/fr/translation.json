@@ -1,0 +1,159 @@
+{
+  "sidebar": {
+    "dashboard": "Accueil",
+    "leads": "Prospects",
+    "contacts": "Contacts",
+    "deals": "Affaires",
+    "companies": "Entreprises",
+    "investor": "Relations investisseurs",
+    "settings": "Paramètres",
+    "help": "Aide"
+  },
+  "header": {
+    "search_here": "Rechercher ici",
+    "sign_out": "Se déconnecter",
+    "settings": "Paramètres"
+  },
+  "click_to_upgrade": {
+    "label": "surclasser",
+    "see_more": "Voir plus"
+  },
+  "leads": {
+    "recommended_Leads": "Prospects recommandés",
+    "click_see_more": "Cliquez sur 'Voir plus' pour accéder jusqu'à 100 prospects par jour",
+    "found_lead": "{{count}} prospect trouvé, recherche d'autres...",
+    "found_lead_plural": "{{count}} prospects trouvés, recherche d'autres...",
+    "refresh_AI_selection": "Actualiser la sélection IA",
+    "share_leads": "Partager les prospects",
+    "edit_icp": "Modifier l'ICP",
+    "fit": "adapté",
+    "search_or_prompt_here": "Recherchez ou saisissez une requête ici...",
+    "currently_generating_leads": "Génération des prospects en cours, veuillez patienter un instant",
+    "no_leads_found": "Aucun prospect trouvé pour le moment.",
+    "disclaimer": "Les prospects fournis sont destinés exclusivement aux communications professionnelles B2B. Pour respecter la vie privée et se conformer au RGPD, ne contactez pas les personnes à des fins personnelles et n'ajoutez pas leurs coordonnées à des newsletters sans leur consentement explicite.",
+    "notifications": {
+      "update_success_title": "Succès",
+      "update_success_text": "Préférences mises à jour avec succès",
+      "update_failed_title": "Échec de la mise à jour",
+      "update_failed_text": "Échec de la mise à jour des préférences"
+    },
+    "email_unavailable_title": "Email indisponible",
+    "email_unavailable_text": "Ce prospect n'a pas encore d'adresse e-mail disponible.",
+    "toast": {
+      "opened_gmail_compose": "Fenêtre de composition Gmail ouverte",
+      "popup_blocked": "Popup bloqué. Veuillez autoriser les popups et réessayer.",
+      "intro_sent": "E-mail d'introduction envoyé avec succès",
+      "generate_intro_failed": "Échec de la génération de l'e-mail d'introduction",
+      "subject_body_required": "Le sujet et le corps sont requis",
+      "failed_send_intro": "Échec de l'envoi de l'e-mail d'introduction",
+      "failed_send_after_auth": "Échec de l'envoi de l'e-mail d'introduction après autorisation Gmail"
+    },
+    "dialogs": {
+      "not_enough_leads_title": "Pas assez de prospects",
+      "not_enough_leads_text": "Nous n'avons pas trouvé suffisamment de prospects avec vos critères actuels.",
+      "we_can_try_to_find_more": "Nous pouvons essayer d'en trouver environ {{count}} de plus.",
+      "not_enough_leads_confirm": "Élargir la recherche",
+      "not_enough_leads_cancel": "Conserver les prospects actuels",
+      "subscription_required_title": "Abonnement requis",
+      "subscription_required_text": "Vous devez avoir un abonnement pour actualiser les prospects.",
+      "ok": "OK",
+      "refresh_unavailable_title": "Rafraîchissement indisponible",
+      "refresh_unavailable_upgrade_text": "Votre prochain rafraîchissement est dans <strong>{{time}}</strong><br/><span style=\"font-size:0.95rem;color:#6b7280\">Mais vous pouvez améliorer votre abonnement pour générer plus de prospects maintenant</span>",
+      "upgrade": "Améliorer",
+      "no_leads_found_title": "Aucun prospect trouvé",
+      "success_title": "Succès",
+      "leads_refreshed_success": "Prospects actualisés avec succès !",
+      "error_title": "Erreur",
+      "failed_refresh_text": "Échec de l'actualisation des prospects"
+    },
+    "empty": {
+      "generating_details": "Nous recherchons encore des prospects en fonction de vos préférences. Revenez un peu plus tard.",
+      "update_buyer_persona": "Mettez à jour votre persona d'acheteur pour nous aider à trouver des prospects plus pertinents."
+    },
+    "subscription": {
+      "cta_text": "Vous voulez voir plus de prospects ? Améliorez votre abonnement."
+    },
+    "aria": {
+      "reload_leads": "Recharger les prospects",
+      "share_leads": "Partager les prospects",
+      "lead_settings": "Paramètres des prospects"
+    }
+  },
+  "leadcard": {
+    "add_to_deal": "Ajouter",
+    "adding": "Ajout..."
+  },
+  "leadcard_mobile": {
+    "add_to_deal": "Ajouter",
+    "adding": "Ajout..."
+  },
+  "dashboard": {
+    "hi": "Salut",
+    "how_can_i_help_you_today": "comment puis-je vous aider aujourd'hui"
+  },
+  "deals": {
+    "deals_pipeline": "Pipeline d'affaires",
+    "expected": "attendu",
+    "add_stage": "Ajouter une étape",
+    "new": "nouveau",
+    "contacted": "Contacté",
+    "qualified": "Qualifié",
+    "proposal_sent": "Proposition envoyée",
+    "loading_pipeline": "Chargement du pipeline d'affaires...",
+    "totals": {
+      "expected_percent": "{{percent}}% attendu"
+    },
+    "add_stage_with_plus": "+ {{label}}",
+    "delete_stage_title": "Supprimer l'étape ?",
+    "delete_stage_warning": "Les prospects dans \"{{stageName}}\" seront supprimés définitivement.",
+    "no": "Non",
+    "yes_delete": "Oui, supprimer",
+    "add_lead_to_stage_title": "Ajouter un prospect à l'étape",
+    "avatar_lead_label": "Prospect",
+    "lead_form": {
+      "full_name": "Nom complet",
+      "title": "Fonction",
+      "company": "Entreprise",
+      "email": "E-mail",
+      "phone": "Téléphone",
+      "deal_value": "Valeur de l'affaire",
+      "stage_name_placeholder": "Nom de l'étape",
+      "create_stage_title": "Créer une nouvelle étape",
+      "add_stage": "Ajouter l'étape",
+      "add_lead": "Ajouter un prospect",
+      "adding": "Ajout..."
+    },
+    "delete_lead_title": "Supprimer le prospect ?",
+    "delete_lead_text": "Cela supprimera \"{{name}}\" du pipeline.",
+    "delete_lead_unable_text": "Impossible de supprimer ce prospect car son identifiant est manquant. Veuillez actualiser la page et réessayer.",
+    "edit_lead_title": "Modifier le prospect",
+    "save_changes": "Enregistrer les modifications",
+    "comments_files_title": "Commentaires & Fichiers",
+    "close": "Fermer",
+    "loading": "Chargement...",
+    "no_comments": "Aucun commentaire",
+    "drop_files_here": "Déposez les fichiers ici",
+    "or_click_upload": "ou cliquez pour télécharger (max 5 fichiers)",
+    "download_file": "Télécharger le fichier",
+    "remove": "Supprimer",
+    "files_selected": "{{count}} fichier sélectionné",
+    "files_selected_plural": "{{count}} fichiers sélectionnés",
+    "cancel": "Annuler",
+    "save": "Enregistrer",
+    "saving": "Enregistrement...",
+    "toast": {
+      "failed_generate_suggested": "Échec de la génération du mail suggéré",
+      "suggested_copied": "Mail suggéré copié",
+      "suggested_saved": "Mail suggéré enregistré",
+      "failed_save_suggested": "Échec de l'enregistrement du mail suggéré"
+    }
+  },
+  "companies": {
+    "companies": "Entreprises",
+    "search_company": "Rechercher une entreprise",
+    "show": "Afficher",
+    "filters": "Filtres"
+  }
+
+
+}
